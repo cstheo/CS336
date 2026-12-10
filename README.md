@@ -8,6 +8,7 @@ Course materials and assignments for **Stanford CS336 (Spring 2026)**, taught by
 
 ## Repository Layout
 
+- `notes/` — Symmetric bilingual (`en/` & `zh/`) study notes for Lectures 01–17 with 17 shared diagrams in `notes/figures/` ([Bilingual Portal](notes/README.md) · [English](notes/en/README.md) · [中文版](notes/zh/README.md)).
 - `lectures/` — Official executable Python lectures (`lecture_XX.py`), non-executable PDF slides (`lecture_XX.pdf`), pre-rendered traces (`var/traces/`), and lecture assets (`stanford-cs336/lectures`).
 - `asst1/` — Assignment 1: Basics (`stanford-cs336/assignment1-basics`).
 - `asst2/` — Assignment 2: Systems (`stanford-cs336/assignment2-systems`).
